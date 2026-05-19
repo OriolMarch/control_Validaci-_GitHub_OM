@@ -1,3 +1,7 @@
 Andrea,Edgar and Oriol.
 23, 20 and 19 years old respectively.
 Andrea is a software engineer, Edgar is a graphic designer and Oriol is a student of architecture. They all share a passion for technology and design, often collaborating on projects together. Despite their different backgrounds, they have formed a close friendship and enjoy spending time together outside of work and school.
+Projects they have worked and tools they have used:
+1. Mobile App Development: Andrea led the development of a mobile app for a local business.
+2. Website Redesign: Edgar took the lead on redesigning a website for a non-profit.
+3. Architectural Visualization: Oriol created 3D models and visualizations for an architectural project.
